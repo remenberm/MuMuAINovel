@@ -130,3 +130,7 @@ backend/tests/
 **/test_*.py
 **/*_test.py
 tool/
+
+# Composer build caches
+.python-build/
+.cache/
